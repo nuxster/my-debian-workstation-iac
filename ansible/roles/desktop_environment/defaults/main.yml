@@ -338,6 +338,20 @@ desktop_environment_dconf_settings:
   /org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/command: "'{{ desktop_environment_default_terminal_emulator }}'"
   /org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/binding: "'<Super>Return'"
 
+  # Gnome Text Editor Configuration
+  /org/gnome/TextEditor/keybindings: "'vim'"
+  /org/gnome/TextEditor/show-line-numbers: true
+  /org/gnome/TextEditor/highlight-current-line: true
+  /org/gnome/TextEditor/highlight-matching-brackets: true
+  /org/gnome/TextEditor/show-right-margin: true
+  /org/gnome/TextEditor/right-margin-position: 80
+  /org/gnome/TextEditor/use-system-font: false
+  /org/gnome/TextEditor/custom-font: "'Iosevka Nerd Font 12'"
+  /org/gnome/TextEditor/auto-indent: true
+  /org/gnome/TextEditor/indent-style: "'space'"
+  /org/gnome/TextEditor/tab-width: 4
+  /org/gnome/TextEditor/spellcheck: true
+
 ### Power settings depending on the destination device
 desktop_environment_dconf_power_settings: >-
   {{
